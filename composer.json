@@ -1,0 +1,19 @@
+{
+    "name": "danielacd/modulo10",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Danielacd\\Modulo10\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Daniela Beatriz Castro Delgado",
+            "email": "danielacasd369@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
