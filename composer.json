@@ -14,6 +14,8 @@
     ],
     "minimum-stability": "stable",
     "require": {
-        "psy/psysh": "^0.12.24"
+        "psy/psysh": "^0.12.24",
+        "pragmarx/google2fa": "^9.1",
+        "phpmailer/phpmailer": "^7.5"
     }
 }
